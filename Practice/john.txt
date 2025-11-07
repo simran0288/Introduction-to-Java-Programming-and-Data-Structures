@@ -1,0 +1,3 @@
+ is a good person.
+ likes to code.
+ is learning Java.
